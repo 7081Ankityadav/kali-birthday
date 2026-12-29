@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF0F5">
+  <title>More Little Surprises | A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="bonus-features.css"><link rel="stylesheet" href="journey.css"><link rel="stylesheet" href="pastel-theme.css">
+</head>
+<body data-page="extras">
+  <div id="siteHeader"></div>
+  <main class="bonus-section extras-page" id="bonusSurprises">
+    <div class="bonus-container">
+      <header class="bonus-heading">
+        <p class="bonus-eyebrow">A few more little surprises</p>
+        <h1 id="bonusTitle">Because one celebration <em>isn't enough.</em></h1>
+        <p>More tiny moments, made with love for Kali. Open them in any order.</p>
+      </header>
+
+      <div class="bonus-feature-grid extras-activity-grid">
+        <article class="bonus-card bonus-letter-card" id="bonusLetterCard">
+          <p class="bonus-eyebrow">A note, just for you</p>
+          <h2>A Special Message For You</h2>
+          <button class="bonus-envelope" id="bonusEnvelope" type="button" aria-expanded="false" aria-controls="bonusLetterText">
+            <span class="bonus-envelope-flap"></span><span class="bonus-envelope-seal">♡</span><span class="bonus-envelope-label">Open your letter</span>
+          </button>
+          <p class="bonus-typed-letter" id="bonusLetterText" aria-live="polite"></p>
+        </article>
+        <section class="bonus-countdown-card" id="bonusCountdownCard" aria-labelledby="bonusCountdownTitle">
+          <p class="bonus-eyebrow">Counting down to your day</p>
+          <h2 id="bonusCountdownTitle">The next trip around the sun</h2>
+          <div class="bonus-countdown" id="bonusCountdown" aria-live="polite">
+            <div><strong id="bonusDays">--</strong><span>days</span></div><div><strong id="bonusHours">--</strong><span>hours</span></div>
+            <div><strong id="bonusMinutes">--</strong><span>minutes</span></div><div><strong id="bonusSeconds">--</strong><span>seconds</span></div>
+          </div>
+          <p class="bonus-countdown-note" id="bonusCountdownNote"></p>
+        </section>
+      </div>
+
+      <div class="bonus-feature-grid bonus-feature-grid-lower">
+        <article class="bonus-card bonus-virtual-gift-card" id="bonusVirtualGiftCard">
+          <p class="bonus-eyebrow">A tiny present, a big hug</p><h2>One more little surprise</h2>
+          <button class="bonus-virtual-gift" id="bonusVirtualGift" type="button" aria-expanded="false" aria-controls="bonusVirtualGiftMessage">
+            <span class="bonus-virtual-gift-box">🎁</span><span>Unwrap your surprise</span>
+          </button>
+          <div class="bonus-virtual-reveal" id="bonusVirtualGiftMessage" hidden>
+            <img class="bonus-virtual-photo" id="bonusVirtualPhoto" alt="A little birthday memory" hidden>
+            <p>You are a once-in-a-lifetime kind of friend. Never forget how loved you are. ♡</p>
+          </div>
+        </article>
+        <article class="bonus-card bonus-puzzle-card" id="bonusPuzzleCard">
+          <p class="bonus-eyebrow">A memory, piece by piece</p><h2>Unlock a special memory</h2>
+          <p class="bonus-puzzle-instructions" id="bonusPuzzleInstructions">Tap two pieces to swap them until the picture is complete.</p>
+          <div class="bonus-puzzle" id="bonusPuzzle" aria-label="Photo puzzle"></div>
+          <p class="bonus-puzzle-win" id="bonusPuzzleWin" aria-live="polite" hidden>You Unlocked a Special Memory! ❤️</p>
+        </article>
+      </div>
+
+      <div class="bonus-feature-grid bonus-feature-grid-lower">
+        <article class="bonus-card bonus-voice-card" id="bonusVoiceCard">
+          <p class="bonus-eyebrow">A little something in my own voice</p><h2>Listen to My Special Message</h2>
+          <button class="bonus-action-button" id="bonusVoiceButton" type="button" aria-label="Play my special voice message">▶ <span id="bonusVoiceLabel">Play message</span></button>
+          <p class="bonus-hint">A message recorded just for you.</p><audio id="bonusVoiceAudio" preload="none"></audio>
+        </article>
+        <article class="bonus-card bonus-fireworks-card" id="bonusFireworksCard">
+          <p class="bonus-eyebrow">Make a little more magic</p><h2>A sky full of birthday wishes</h2>
+          <button class="bonus-action-button" id="bonusFireworksButton" type="button">Light up the sky ✨</button>
+          <p class="bonus-hint">A little celebration, just because.</p>
+        </article>
+      </div>
+
+      <section class="bonus-finale-card" id="bonusFinaleCard" aria-labelledby="bonusFinaleTitle">
+        <p class="bonus-eyebrow">One last surprise is waiting</p>
+        <h2 id="bonusFinaleTitle">Ready for the grand finale?</h2>
+        <p>Open the letter, view the timeline, unwrap the gift, solve the puzzle, play the voice message, and light up the sky to unlock your final birthday surprise.</p>
+        <div class="bonus-progress" id="bonusProgress" aria-live="polite">Surprises opened: 0 / 7</div>
+        <button class="bonus-action-button bonus-finale-button" id="bonusFinaleButton" type="button" disabled>Unlock the grand surprise ✨</button>
+      </section>
+      <p class="extras-note" style="text-align:center; margin-top:20px">The main birthday journey continues on the final wish page.</p>
+    </div>
+  </main>
+  <nav class="page-navigation" aria-label="Page navigation">
+    <a class="button button-outline" href="gift.html"><span aria-hidden="true">←</span> Back: Gift</a>
+    <a class="page-navigation-spacer" href="timeline.html">Revisit the memory timeline</a>
+    <a class="button button-gold" href="final.html">Next: Final Birthday Wish <span aria-hidden="true">→</span></a>
+  </nav>
+  <footer class="journey-footer">Made with love, just for you. ♡</footer>
+  <div id="birthdayEffects"></div>
+  <div class="bonus-final-screen" id="bonusFinalScreen" role="dialog" aria-modal="true" aria-labelledby="bonusFinalHeading" hidden>
+    <button class="bonus-final-close" id="bonusFinalClose" type="button" aria-label="Close final surprise">×</button>
+    <div class="bonus-final-content">
+      <p class="bonus-eyebrow">For Kali, with all my heart</p>
+      <div class="bonus-final-photos" id="bonusFinalPhotos" aria-label="Birthday memory photos"></div>
+      <p class="bonus-final-message">Some people make ordinary moments extraordinary. Thank you for being one of them. ❤️</p>
+      <h2 id="bonusFinalHeading">HAPPY BIRTHDAY, KALI! 🎂🎉</h2>
+      <p>May your next trip around the sun be full of all the joy you give to everyone else.</p>
+      <button class="bonus-action-button" id="bonusFinalCelebrate" type="button">Celebrate again 🎆</button>
+    </div>
+  </div>
+  <script src="birthday-data.js"></script><script src="site-shell.js"></script><script src="script.js"></script><script src="bonus-features.js"></script>
+</body>
+</html>

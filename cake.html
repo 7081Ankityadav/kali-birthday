@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF0F5">
+  <title>Make a Wish | A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="bonus-features.css"><link rel="stylesheet" href="journey.css"><link rel="stylesheet" href="pastel-theme.css">
+</head>
+<body data-page="cake">
+  <div id="siteHeader"></div>
+  <main class="journey-main">
+    <section class="cake-section section cake-page-section">
+      <div class="cake-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Make a wish, birthday girl</p>
+        <h1>Make a Wish, Kali! <em>✨</em></h1>
+        <p class="section-sub">Close your eyes, think of something wonderful, then blow out the candles. Your wish is safe with us.</p>
+        <div class="cake-actions">
+          <button class="button button-gold cake-cut-button" id="cakeCutButton" type="button">Let's Cut the Cake 🎂</button>
+          <button class="button button-outline" id="candleButton" type="button">Blow out the candles <span aria-hidden="true">✦</span></button>
+        </div>
+        <p class="cake-message" id="cakeMessage" aria-live="polite">Go on — make your wish!</p>
+        <p class="cake-cut-message" id="cakeCutMessage" aria-live="polite"></p>
+        <a class="button button-gold cake-next-button" id="cakeContinue" href="memories.html" aria-disabled="true" tabindex="-1">Continue to Memories ✨</a>
+      </div>
+      <div class="cake-scene">
+        <span class="cake-spark cake-spark-one" aria-hidden="true">✧</span><span class="cake-spark cake-spark-two" aria-hidden="true">✦</span>
+        <div class="cake-glow"></div>
+        <div class="cake-wrap" id="cake" aria-label="A birthday cake with three lit candles">
+          <div class="candles"><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span></div>
+          <div class="cake-top"></div><div class="cake-body"><span>♡</span><span>✦</span><span>♡</span></div><div class="cake-drip"></div>
+          <span class="cake-right-piece" aria-hidden="true"><i class="slice-top"></i><i class="slice-body">✦　♡</i></span><div class="cake-plate"></div>
+        </div>
+        <button class="cake-knife" id="cakeKnife" type="button" aria-label="Drag or click the knife to cut the birthday cake"><span class="knife-blade"></span><span class="knife-handle"></span></button>
+        <span class="knife-hint" id="knifeHint">Drag the knife across the cake — or tap it!</span>
+        <span class="cake-label">baked with bestie love</span>
+      </div>
+    </section>
+  </main>
+  <nav class="page-navigation" aria-label="Page navigation">
+    <a class="button button-outline" href="celebration.html"><span aria-hidden="true">←</span> Back: Celebration</a>
+    <span class="page-navigation-spacer">Cut your cake to continue to the memories ✨</span>
+  </nav>
+  <footer class="journey-footer">Made with love, just for you. ♡</footer>
+  <div id="birthdayEffects"></div>
+  <script src="birthday-data.js"></script><script src="site-shell.js"></script><script src="script.js"></script>
+</body>
+</html>

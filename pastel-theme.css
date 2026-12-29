@@ -1,0 +1,394 @@
+:root {
+  color-scheme: light;
+  --night: #FFF0F5;
+  --night-soft: #FFE4EC;
+  --panel: #FFFFFF;
+  --panel-light: #FFF8FB;
+  --text: #713B55;
+  --muted: #9A657A;
+  --pink: #FF69A6;
+  --pink-bright: #E75480;
+  --purple: #D98DAF;
+  --gold: #E75480;
+  --gold-pale: #713B55;
+  --line: #FFC1D6;
+  --accent-pink: #E75480;
+  --soft-pink: #FFE4EC;
+  --blush: #FFF0F5;
+  --card-white: #FFFFFF;
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 105, 166, .12), transparent 24rem),
+    radial-gradient(circle at 88% 28%, rgba(231, 84, 128, .08), transparent 22rem),
+    #FFF0F5 !important;
+  color: #713B55 !important;
+}
+
+body, p, span, time {
+  transition-property: color, background-color, border-color, box-shadow;
+  transition-duration: .2s;
+}
+
+h1, h2, h3, h4, h5, h6,
+.password-card h1,
+.welcome-title,
+.cake-copy h1,
+.cake-copy h2,
+.invitation-card h1,
+.final-content h2,
+.celebration-page h1,
+.bonus-heading h2,
+.bonus-card h2,
+.bonus-card h3,
+.bonus-finale-card h2,
+.timeline-entry h2 {
+  color: #713B55 !important;
+  text-shadow: none !important;
+}
+
+h1 em, h2 em, h3 em,
+.welcome-title em,
+.cake-copy h1 em,
+.invitation-card h1 em,
+.final-content h2 em,
+.bonus-heading h2 em {
+  color: #E75480 !important;
+}
+
+.topbar,
+.journey-footer,
+.password-card,
+.invitation-card,
+.moment-card,
+.journey-panel,
+.timeline-entry,
+.bonus-card,
+.bonus-timeline-card,
+.bonus-countdown-card,
+.bonus-finale-card,
+.hero-glass-card,
+.letter-card,
+.memory-gallery-page,
+.cake-section,
+.letter-section,
+.moments-section,
+.welcome-page-main,
+.journey-main,
+.bonus-section,
+.extras-page,
+.celebration-page,
+.final-page,
+.final-section,
+.password-gate,
+.lightbox {
+  background-color: #FFFFFF !important;
+  border-color: #FFC1D6 !important;
+  box-shadow: 0 18px 50px rgba(231, 84, 128, .12) !important;
+  color: #713B55 !important;
+}
+
+.password-gate,
+.celebration-page,
+.final-section,
+.bonus-section,
+.cake-section,
+.letter-section,
+.moments-section,
+.journey-main {
+  background:
+    radial-gradient(circle at 20% 12%, rgba(255, 105, 166, .12), transparent 18rem),
+    radial-gradient(circle at 82% 82%, rgba(231, 84, 128, .08), transparent 20rem),
+    #FFF0F5 !important;
+}
+
+.password-gate-glow {
+  border-color: rgba(231, 84, 128, .18) !important;
+  box-shadow: 0 0 100px rgba(255, 105, 166, .14), inset 0 0 70px rgba(255, 228, 236, .75) !important;
+}
+
+.password-card,
+.invitation-card,
+.moment-card,
+.journey-panel,
+.timeline-entry,
+.bonus-card,
+.bonus-timeline-card,
+.bonus-countdown-card,
+.bonus-finale-card,
+.hero-glass-card {
+  background: #FFFFFF !important;
+  box-shadow: 0 16px 42px rgba(231, 84, 128, .14), inset 0 1px rgba(255, 255, 255, .9) !important;
+}
+
+.password-card > p:not(.password-error, .password-success),
+.password-label,
+.password-card-footnote,
+.password-card-kicker,
+.password-card-footnote,
+.section-sub,
+.welcome-copy,
+.hero-description,
+.hero-subtitle,
+.invitation-copy,
+.invitation-status,
+.moment-card p,
+.timeline-entry p,
+.timeline-entry time,
+.journey-heading > p,
+.journey-footer,
+.bonus-heading > p,
+.bonus-subheading > p,
+.bonus-hint,
+.bonus-puzzle-instructions,
+.bonus-finale-card > p,
+.bonus-countdown-note,
+.bonus-typed-letter,
+.bonus-virtual-reveal,
+.final-pretitle,
+.final-signoff,
+.final-content > p,
+.cake-celebration-copy,
+.cake-message,
+.cake-cut-message,
+.cake-label,
+.knife-hint,
+.extras-note,
+.muted {
+  color: #9A657A !important;
+}
+
+.password-card input,
+.letter-card,
+.bonus-countdown > div,
+.bonus-virtual-gift,
+.bonus-memory-deck,
+.bonus-memory,
+.bonus-envelope,
+.bonus-puzzle,
+.bonus-memory-reset,
+.bonus-action-button,
+.music-button,
+.password-unlock-button,
+.button,
+.no-button {
+  border-color: #FFC1D6 !important;
+}
+
+.password-card input {
+  background: #FFF8FB !important;
+  color: #713B55 !important;
+}
+
+.password-card input:focus {
+  border-color: #FF69A6 !important;
+  box-shadow: 0 0 0 3px rgba(255, 105, 166, .12), 0 0 18px rgba(231, 84, 128, .12) !important;
+}
+
+.password-unlock-button,
+.button-gold,
+.button-primary,
+.bonus-action-button,
+.bonus-finale-button,
+.password-unlock-button {
+  background: linear-gradient(135deg, #FF69A6, #E75480) !important;
+  border: 1px solid #FF9FC4 !important;
+  box-shadow: 0 10px 28px rgba(231, 84, 128, .22) !important;
+  color: #FFFFFF !important;
+}
+
+.button-gold:hover,
+.button-primary:hover,
+.password-unlock-button:hover,
+.bonus-action-button:hover:not(:disabled) {
+  box-shadow: 0 13px 34px rgba(231, 84, 128, .32) !important;
+}
+
+.button-outline,
+.music-button,
+.bonus-memory-reset,
+.bonus-virtual-gift,
+.bonus-envelope {
+  background: #FFF8FB !important;
+  color: #713B55 !important;
+}
+
+.topbar {
+  border-bottom: 1px solid #FFC1D6 !important;
+  background: rgba(255, 255, 255, .82) !important;
+  backdrop-filter: blur(18px);
+}
+
+.brand,
+.brand span,
+.eyebrow,
+.moment-number,
+.bonus-eyebrow,
+.cake-celebration-eyebrow,
+.password-card-kicker,
+.page-navigation-spacer,
+.extras-link,
+.timeline-entry time,
+.bonus-progress,
+.bonus-countdown strong,
+.cake-message,
+.cake-cut-message {
+  color: #E75480 !important;
+}
+
+.journey-footer {
+  background: #FFF0F5 !important;
+  border-top-color: #FFC1D6 !important;
+  color: #9A657A !important;
+}
+
+.ambient,
+.hero-orbit,
+.password-gate-glow {
+  opacity: .14 !important;
+  filter: blur(90px);
+}
+
+.ambient-one { background: #FF69A6 !important; }
+.ambient-two { background: #E75480 !important; }
+.floating-decor span,
+.floating-decor span:nth-child(2),
+.floating-decor span:nth-child(5),
+.final-stars span,
+.cake-spark,
+.cake-celebration-float,
+.cake-reveal-float {
+  color: #E75480 !important;
+  text-shadow: 0 0 18px rgba(255, 105, 166, .28) !important;
+}
+
+.party-balloons,
+.confetti-layer,
+.fireworks-layer,
+.bonus-effects {
+  filter: saturate(.85) brightness(1.08);
+}
+
+.invitation-card,
+.moment-card,
+.timeline-entry,
+.journey-panel,
+.bonus-card,
+.bonus-countdown-card,
+.bonus-finale-card {
+  backdrop-filter: blur(12px);
+}
+
+.letter-card {
+  background: #FFFFFF !important;
+  color: #713B55 !important;
+  box-shadow: 0 18px 48px rgba(231, 84, 128, .16) !important;
+}
+
+.letter-card p,
+.letter-card .letter-signoff,
+.letter-card .letter-edit-note {
+  color: #713B55 !important;
+}
+
+.letter-card .letter-script,
+.letter-card .letter-signoff span {
+  color: #E75480 !important;
+}
+
+.lightbox,
+.bonus-final-screen {
+  background: rgba(255, 240, 245, .96) !important;
+  color: #713B55 !important;
+  backdrop-filter: blur(18px);
+}
+
+.close-lightbox,
+.lightbox-nav,
+.bonus-final-close {
+  border-color: #FFC1D6 !important;
+  background: #FFFFFF !important;
+  color: #713B55 !important;
+  box-shadow: 0 8px 22px rgba(231, 84, 128, .12);
+}
+
+.bonus-memory-deck,
+.bonus-memory {
+  background: #FFFFFF !important;
+  color: #713B55 !important;
+  box-shadow: 0 18px 42px rgba(231, 84, 128, .16) !important;
+  border-color: #FFC1D6 !important;
+}
+
+.bonus-memory-copy h2,
+.bonus-memory-copy h4,
+.bonus-memory-deck-title,
+.bonus-memory-deck-action {
+  color: #713B55 !important;
+}
+
+.bonus-memory-copy p,
+.bonus-memory-copy time,
+.bonus-progress {
+  color: #9A657A !important;
+}
+
+.bonus-countdown > div {
+  background: #FFF8FB !important;
+}
+
+.bonus-countdown strong,
+.bonus-final-message,
+.bonus-final-content h2,
+.bonus-reveal-message,
+.bonus-puzzle-win {
+  color: #E75480 !important;
+  text-shadow: none !important;
+}
+
+.bonus-finale-card,
+.bonus-countdown-card {
+  background: #FFFFFF !important;
+}
+
+.cake-glow {
+  background: rgba(255, 105, 166, .22) !important;
+}
+
+.music-controls {
+  position: fixed;
+  z-index: 1000;
+  right: 18px;
+  bottom: 18px;
+  padding: 5px;
+  border: 1px solid #FFC1D6;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .92);
+  box-shadow: 0 10px 32px rgba(231, 84, 128, .20);
+  backdrop-filter: blur(14px);
+}
+
+.music-controls .music-button {
+  background: linear-gradient(135deg, #FF69A6, #E75480) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 7px 18px rgba(231, 84, 128, .18);
+}
+
+.music-controls .mute-button {
+  background: #FFF8FB !important;
+  color: #713B55 !important;
+  box-shadow: none;
+}
+
+@media (max-width: 650px) {
+  .music-controls {
+    right: 12px;
+    bottom: 12px;
+  }
+}
+
+.party-confirmed strong,
+.confirmed-sparkles {
+  color: #E75480 !important;
+}

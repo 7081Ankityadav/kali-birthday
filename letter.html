@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF0F5">
+  <title>A Little Letter | A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="bonus-features.css"><link rel="stylesheet" href="journey.css"><link rel="stylesheet" href="pastel-theme.css">
+</head>
+<body data-page="letter">
+  <div id="siteHeader"></div>
+  <main class="journey-main">
+    <section class="letter-section section">
+      <header class="letter-heading journey-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little note, from me to you</p>
+        <h1>Something from <em>the heart.</em></h1>
+        <p class="section-sub">There are things that are better written down. This is one of them.</p>
+      </header>
+      <div class="letter-layout">
+        <button class="envelope" id="letterButton" type="button" aria-expanded="false" aria-controls="letterContent">
+          <span class="envelope-back"></span><span class="envelope-paper"></span><span class="envelope-flap"></span><span class="envelope-seal">♡</span><span class="envelope-label" id="envelopeLabel">Open your letter</span>
+        </button>
+        <article class="letter-card" id="letterContent" aria-hidden="true">
+          <p class="letter-script">Dear Kali,</p>
+          <p>Happy birthday to one of my favorite people. I hope today brings you the kind of joy you so effortlessly bring to everyone around you.</p>
+          <p>Thank you for all the laughs, the little check-ins, and for being exactly who you are. Life is warmer, funnier, and a whole lot more wonderful with you in it.</p>
+          <p>May the year ahead be full of new adventures, big dreams coming true, and all the love your heart can hold. Never forget just how special you are.</p>
+          <p class="letter-signoff">Always cheering you on,<br><span>Your friend ♡</span></p>
+          <p class="letter-edit-note">Personalize this note in <code>letter.html</code>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <nav class="page-navigation" aria-label="Page navigation">
+    <a class="button button-outline" href="timeline.html"><span aria-hidden="true">←</span> Back: Timeline</a>
+    <a class="button button-gold" href="gift.html">Next: A Little Gift <span aria-hidden="true">→</span></a>
+  </nav>
+  <footer class="journey-footer">Made with love, just for you. ♡</footer>
+  <div id="birthdayEffects"></div>
+  <script src="birthday-data.js"></script><script src="site-shell.js"></script><script src="script.js"></script>
+</body>
+</html>

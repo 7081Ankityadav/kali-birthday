@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF0F5">
+  <title>Our Beautiful Memories | A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="bonus-features.css"><link rel="stylesheet" href="journey.css"><link rel="stylesheet" href="pastel-theme.css">
+</head>
+<body data-page="memories">
+  <div id="siteHeader"></div>
+  <main class="journey-main">
+    <header class="journey-heading">
+      <p class="eyebrow"><span class="eyebrow-line"></span> A few favorite snapshots</p>
+      <h1>Our Beautiful Memories <em>❤️</em></h1>
+      <p>Tap the little stack to let the memories unfold.</p>
+    </header>
+    <section class="bonus-timeline-card memory-gallery-page">
+      <div class="bonus-timeline" id="memoryGallery">
+        <button class="bonus-memory-deck" id="memoryDeck" type="button" aria-expanded="false" aria-controls="memoryCards">
+          <span class="bonus-memory-deck-title">Our Beautiful Memories ❤️</span>
+          <span class="bonus-memory-deck-action">Click to Reveal ✨</span>
+        </button>
+        <button class="bonus-memory-reset hidden" id="memoryReset" type="button">Close memories ↩</button>
+        <div class="bonus-memory-cards" id="memoryCards" aria-hidden="true">
+          <article class="bonus-memory">
+            <button class="bonus-memory-open" type="button" data-photo-index="0" aria-label="View a quiet moment with a favorite book">
+              <img src="images/memory-01.jpeg" alt="A quiet moment with a favorite book"><span class="bonus-memory-copy"><time>A favorite pause</time><h2>A quiet moment</h2><p>A quiet moment with a favorite book.</p></span>
+            </button>
+          </article>
+          <article class="bonus-memory">
+            <button class="bonus-memory-open" type="button" data-photo-index="1" aria-label="View a smile beneath the colorful lights">
+              <img src="images/memory-02.jpeg" alt="A smile beneath the colorful lights"><span class="bonus-memory-copy"><time>A lovely outing</time><h2>A smile under the lights</h2><p>A smile beneath the colorful lights.</p></span>
+            </button>
+          </article>
+          <article class="bonus-memory">
+            <button class="bonus-memory-open" type="button" data-photo-index="2" aria-label="View a playful moment from a sweet outing">
+              <img src="images/memory-03.jpeg" alt="A playful moment from a sweet outing"><span class="bonus-memory-copy"><time>A playful day</time><h2>A little mischief</h2><p>A playful moment from a sweet outing.</p></span>
+            </button>
+          </article>
+          <article class="bonus-memory">
+            <button class="bonus-memory-open" type="button" data-photo-index="3" aria-label="View a happy face after the fun">
+              <img src="images/memory-04.jpeg" alt="A happy face after the fun"><span class="bonus-memory-copy"><time>A happy memory</time><h2>Smiles all around</h2><p>A happy face after the fun.</p></span>
+            </button>
+          </article>
+          <article class="bonus-memory">
+            <button class="bonus-memory-open" type="button" data-photo-index="4" aria-label="View a memory sharing laughs and treats">
+              <img src="images/memory-05.jpeg" alt="Sharing laughs and treats together"><span class="bonus-memory-copy"><time>A moment to remember</time><h2>Treats and togetherness</h2><p>Sharing laughs and treats together.</p></span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <nav class="page-navigation" aria-label="Page navigation">
+    <a class="button button-outline" href="cake.html"><span aria-hidden="true">←</span> Back: Cake</a>
+    <a class="button button-gold" href="timeline.html">Next: Memory Timeline <span aria-hidden="true">→</span></a>
+  </nav>
+  <footer class="journey-footer">Made with love, just for you. ♡</footer>
+  <div id="birthdayEffects"></div>
+  <script src="birthday-data.js"></script><script src="site-shell.js"></script><script src="script.js"></script>
+</body>
+</html>

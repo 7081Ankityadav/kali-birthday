@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF0F5">
+  <meta name="description" content="A little birthday surprise made with love for Kali.">
+  <title>A Birthday Surprise for Kali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="password-gate.css">
+  <link rel="stylesheet" href="pastel-theme.css">
+</head>
+<body>
+  <section class="password-gate" id="passwordGate" role="dialog" aria-modal="true" aria-labelledby="passwordTitle" aria-describedby="passwordPrompt">
+    <div class="password-gate-glow" aria-hidden="true"></div>
+    <div class="password-floaters" aria-hidden="true">
+      <span>♡</span><span>✦</span><span>✧</span><span>♡</span><span>✷</span><span>✦</span>
+    </div>
+    <form class="password-card" id="passwordForm">
+      <span class="password-card-kicker">A birthday surprise, just for you</span>
+      <span class="password-lock" aria-hidden="true">🔐</span>
+      <h1 id="passwordTitle">A Little Surprise Awaits You! <span>❤️</span></h1>
+      <p id="passwordPrompt">Enter the Secret Password to Continue.</p>
+      <label class="password-label" for="secretPassword">Secret password</label>
+      <input id="secretPassword" name="password" type="password" inputmode="numeric" autocomplete="off" required aria-describedby="passwordError passwordSuccess">
+      <button class="password-unlock-button" id="passwordUnlock" type="submit">Unlock <span aria-hidden="true">🔓</span></button>
+      <p class="password-error" id="passwordError" role="alert" hidden>Oops! Wrong Password. Try Again! ❤️</p>
+      <p class="password-success" id="passwordSuccess" role="status" aria-live="polite" hidden>Surprise Unlocked! 🎉</p>
+      <span class="password-card-footnote">a little magic is just one secret away</span>
+    </form>
+  </section>
+  <script src="password-gate.js"></script>
+</body>
+</html>
