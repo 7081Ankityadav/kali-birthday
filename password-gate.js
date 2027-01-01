@@ -1,5 +1,5 @@
 (() => {
-  const correctPassword = "2027";
+  const correctPassword = "19";
   const gate = document.getElementById("passwordGate");
   const form = document.getElementById("passwordForm");
   const input = document.getElementById("secretPassword");
